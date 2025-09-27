@@ -29,7 +29,8 @@
   "scripts": {
     "types": "tsc --noEmit --project tsconfig.json",
     "build": "rslib build",
-    "eslint": "eslint ."
+    "lint": "eslint .",
+    "fixlint": "eslint . --fix"
   },
   "devDependencies": {
     "@rslib/core": "0.14.0",
