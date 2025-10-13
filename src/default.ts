@@ -16,7 +16,7 @@ const style = stylistic.configs.customize({
 
 export const config: ConfigArray = [
   {
-    ignores: ['terraform', '.dist', '.coverage', 'node_modules', '.autogen', '.husky'],
+    ignores: ['terraform', '.dist', '.coverage', 'node_modules', '.autogen', '.husky', 'dist'],
   },
   ...tseslint.config(
     {
