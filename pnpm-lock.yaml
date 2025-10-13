@@ -7,32 +7,31 @@ settings:
 importers:
 
   .:
-    dependencies:
-      '@eslint/js':
-        specifier: 9.36.0
-        version: 9.36.0
-      '@stylistic/eslint-plugin':
-        specifier: 5.4.0
-        version: 5.4.0(eslint@9.36.0(jiti@2.6.0))
-      eslint:
-        specifier: 9.36.0
-        version: 9.36.0(jiti@2.6.0)
-      jiti:
-        specifier: 2.6.0
-        version: 2.6.0
-      typescript-eslint:
-        specifier: 8.44.1
-        version: 8.44.1(eslint@9.36.0(jiti@2.6.0))(typescript@5.9.2)
     devDependencies:
+      '@eslint/js':
+        specifier: ^9.36.0
+        version: 9.36.0
       '@rslib/core':
         specifier: 0.14.0
         version: 0.14.0(typescript@5.9.2)
+      '@stylistic/eslint-plugin':
+        specifier: ^5.4.0
+        version: 5.4.0(eslint@9.36.0(jiti@2.6.0))
       '@types/node':
         specifier: 22.18.6
         version: 22.18.6
+      eslint:
+        specifier: ^9.36.0
+        version: 9.36.0(jiti@2.6.0)
+      jiti:
+        specifier: ^2.6.0
+        version: 2.6.0
       typescript:
         specifier: 5.9.2
         version: 5.9.2
+      typescript-eslint:
+        specifier: ^8.44.1
+        version: 8.44.1(eslint@9.36.0(jiti@2.6.0))(typescript@5.9.2)
 
 packages:
 
