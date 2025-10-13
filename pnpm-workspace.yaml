@@ -1,0 +1,38 @@
+autoInstallPeers:             true
+dedupeDirectDeps:             true
+engineStrict:                 true
+gitBranchLockfile:            true
+gitChecks:                    true
+hoistPattern:
+  - '*types*'
+  - '!@types/react'
+  - '!@types/node'
+hoistWorkspacePackages:       true
+managePackageManagerVersions: true
+mergeGitBranchLockfilesBranchPattern:
+  - main
+
+nodeOptions:                  ${NODE_OPTIONS:- } --enable-source-maps
+nodeVersion:                  22.15.0
+onlyBuiltDependencies:
+  - '@parcel/watcher'
+  - core-js
+  - esbuild
+  - msgpackr-extract
+packageManagerStrict:         true
+packageManagerStrictVersion:  true
+preferSymlinkedExecutables:   true
+publishBranch:                main
+
+registry:                     https://registry.npmjs.org/
+
+requiredScripts:
+  - build
+saveExact:                    true
+savePrefix:                   ^
+saveWorkspaceProtocol:        rolling
+strictDepBuilds:              true
+strictPeerDependencies:       true
+useBetaCli:                   true
+useNodeVersion:               22.15.0
+verifyDepsBeforeRun:          error

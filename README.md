@@ -1,1 +1,1 @@
-# eslint-config
+# @ryanemcdaniel/eslint-config
