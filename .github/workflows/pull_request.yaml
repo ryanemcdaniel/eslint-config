@@ -16,8 +16,6 @@ jobs:
           node-version: 22.15.0
           cache: pnpm
       - run: npm install -g npm@latest
-      - run: npm -v
-      - run: pnpm -v
       - run: pnpm install
       - run: pnpm types
       - run: pnpm lint
