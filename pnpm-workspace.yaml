@@ -2,7 +2,7 @@ autoInstallPeers:             true
 dedupeDirectDeps:             true
 engineStrict:                 true
 gitBranchLockfile:            true
-gitChecks:                    true
+gitChecks:                    false
 hoistPattern:
   - '*types*'
   - '!@types/react'
